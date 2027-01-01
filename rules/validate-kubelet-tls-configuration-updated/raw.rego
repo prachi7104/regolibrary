@@ -186,7 +186,7 @@ flag_value(command, name) := value if {
 value_at(args, i) := substring(args[i], indexof(args[i], "=") + 1, -1) if {
 	contains(args[i], "=")
 } else := args[i + 1] if {
-	not startswith(args[i + 1], "--")
+	not startswith(args[i + 1], "-")
 } else := ""
 
 is_kubelet_info(obj) if {
